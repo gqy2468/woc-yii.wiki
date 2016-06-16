@@ -10,4 +10,4 @@ WOC-YII 1.3在1.2的基础上优化了登录系统（密码加密），优化了
 
 ![](http://www.oschina.net/uploads/img/201102/10224608_rcWd.jpg)
 
-![](http://www.oschina.net/uploads/img/201102/10224608_rcWd.jpg)
+![](http://www.oschina.net/uploads/img/201102/10224608_grLA.jpg)
